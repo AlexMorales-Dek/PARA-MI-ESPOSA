@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Amada Esposa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bg-music" loop>
+        <source src="my one and only love.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-btn" class="btn-music" onclick="toggleMusic()">🎵 Reproducir Canción</button>
+
+    <div id="stars-container"></div>
+    <canvas id="garden-canvas"></canvas>
+
+    <div class="container">
+        <h1>Para la mujer de mi vida</h1>
+        <p id="note" class="love-note">
+            "Eres el jardín donde mi corazón siempre encuentra paz. <br>
+            Como estos tulipanes, mi amor por ti florece cada día más fuerte."
+        </p>
+        <button id="bloomBtn" class="btn-garden" onclick="startFlowerAnimation()">Ver florecer nuestro amor</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
